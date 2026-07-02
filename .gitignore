@@ -31,6 +31,13 @@ sysinfo.txt
 # Asset meta data should be tracked
 !*.meta
 
+# Unity history / local editor history
+.history/
+
+# Unity logs
+Logs/
+*.log
+
 # OS generated
 .DS_Store
 Thumbs.db
